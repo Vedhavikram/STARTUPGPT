@@ -1,0 +1,6 @@
+{
+  "name": "StartupGPT Workspace",
+  "description": "An interactive full-stack startup co-founder workspace. Generate practical business ideas, analyze markets, create business model canvases, launch roadmaps, and chat with an expert startup consultant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
